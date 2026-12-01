@@ -4,7 +4,7 @@
     justify-content: center;
     align-items: center;
 }
-.  background{
+.background{
          width: 100%;
     height: 100vh;
     display: flex;
@@ -12,10 +12,16 @@
 .cardbg{
     position: relative;
     justify-content: center;
-    bottom: 740px;
+    bottom: 700px;
     left: 250px;
     width: 1050px;
     height: 650px;
     background-color: hsl(30, 38%, 92%);
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.product{
+width: 300px;
+height: 500px;
+border-radius: 15px;
+
 }
