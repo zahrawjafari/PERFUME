@@ -10,6 +10,8 @@
     display: flex;
 }
 .cardbg{
+    display: flex;
+align-items: center;
     position: relative;
     justify-content: center;
     bottom: 700px;
@@ -33,10 +35,45 @@ border-radius: 15px;
 .h6{
             color: hsl(228, 12%, 48%);
                     font-size: 14px;
-margin: 20px 0px 0px;
+margin: 20px 20px 0px;
 font-family: sans-serif;
+        letter-spacing: 4px;
 }
 .h2{
 font-size: 35px;
-margin: 10px 0px 0px;
+margin: 20px 20px 0px;
+        font-family: 'Fraunces', serif;
+}
+.paragraf{
+font-size: 15px;
+ font-family: 'Montserrat', sans-serif;
+        color: hsl(228, 12%, 48%);
+        margin: 20px 20px 0px;  
+}
+.price{
+ margin: 20px 20px 0px;  
+ font-size: 40px;
+ color: hsl(158, 36%, 37%);
+         font-family: 'Fraunces', serif;
+}
+.span{
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+        color: hsl(228, 12%, 48%);
+        left: 170px;
+        bottom: 70px;
+        text-decoration: line-through;
+}
+.button{
+            position: relative;
+        background-color: hsl(158, 36%, 37%);
+        border-radius: 10px;
+        font-family: 'Montserrat', sans-serif;
+        color: white;
+        font-weight: 500;
+        font-size: 15px;
+        padding: 15px 0;
+        width: 260px;
+        height: 53px;
 }
